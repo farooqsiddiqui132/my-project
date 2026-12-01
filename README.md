@@ -1,26 +1,41 @@
-# Smart Parking System (Starter Project)
+# Smart Parking System 🚗
 
-A beginner-friendly project exploring how software can track parking-slot availability. This first version is a **console simulation**; it does not yet use real sensors or an ESP32.
+A beginner-friendly parking management system developed using Python. This project simulates parking slots and allows users to manage vehicle parking through a simple menu-driven interface.
 
-## Goals
-- Display parking slots as available or occupied.
-- Let a user park or remove a vehicle by selecting a slot.
-- Show how many slots are free.
-- Build a foundation for a future IoT version using ESP32 and distance sensors.
+## Features
+- View parking slot availability
+- Park a vehicle in a selected slot
+- Remove a vehicle from a slot
+- Display available and occupied slots
+- Validate slot numbers and user input
+- Support for six parking slots
 
-## Requirements
-- Python 3.10 or later
+## Technologies Used
+- Python
+- Git and GitHub
 
-## Run
-```bash
-python smart_parking.py
-```
+## How to Run
+1. Install Python on your computer.
+2. Clone or download this repository.
+3. Open the project folder in your terminal.
+4. Run:
 
-## Current status
-- [x] Basic console simulation planned
-- [ ] Slot availability menu
-- [ ] Input validation and testing
-- [ ] ESP32 / sensor integration (future work)
+   `python smart_parking.py`
 
-## Scope and limitations
-This version uses simulated slot states stored in memory. It is for learning and demonstration, not a production parking system. Sensor integration, persistent storage, authentication, and a web dashboard are not implemented yet.
+## Learning Outcomes
+- Python functions and loops
+- Lists and conditional statements
+- Exception handling
+- Basic project development
+- GitHub version control
+
+## Future Improvements
+- Integrate ESP32 hardware and parking sensors
+- Display live parking availability
+- Develop a web-based dashboard
+- Explore IoT-based smart parking
+
+## Author
+**Farooq Siddiqui**  
+Third-Year CSE Student | IoT | Cybersecurity | Blockchain Technology
+
