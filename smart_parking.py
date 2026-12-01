@@ -8,7 +8,7 @@ def show_slots(slots):
 
 
 def main():
-    slots = [False] * 5
+    slots = [False] * 6
 
     while True:
         print("\n=== Smart Parking System ===")
