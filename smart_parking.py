@@ -23,7 +23,7 @@ def main():
             show_slots(slots)
         elif choice in ("2", "3"):
             try:
-                slot_number = int(input("Enter slot number (1-5): "))
+                slot_number = int(input("Enter slot number (1-6): "))
                 if not 1 <= slot_number <= len(slots):
                     print("Invalid slot number.")
                     continue
